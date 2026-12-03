@@ -1,0 +1,31 @@
+STUDENT PERFORMANCE (synthetic, 1,200 records)
+Average Mathematics: 71.89
+Average English: 74.52
+Average Science: 69.61
+Overall average (mean of three subjects): 72.01
+Overall median: 71.67
+Attendance rate vs overall score correlation: 0.359
+Study hours vs overall score correlation: 0.704
+Private school mean overall score: 76.01
+Public school mean overall score: 70.46
+County mean overall scores:
+Kisumu 73.07
+Mombasa 72.17
+Nairobi 71.96
+Nyeri 71.94
+Nakuru 71.84
+Turkana 70.97
+
+DUKA ELECTRONICS (synthetic, 1,000 orders)
+Reporting period: 2026-01-01 to 2026-06-29
+Orders: 1,000
+Units sold: 3,012
+Revenue (KES): 71,792,500
+Average order value (KES): 71,792.50
+Highest-revenue branch: Nairobi (KES 26,106,100)
+Highest-revenue product: Laptop (KES 41,535,000)
+Highest-revenue channel: In-store
+Highest-revenue month: April 2026
+
+CAVEATS
+The datasets are synthetic. Correlation is not causation. Revenue is quantity multiplied by unit price. No cost, discount, return or inventory fields were supplied; profit, margin and stock availability cannot be inferred.
