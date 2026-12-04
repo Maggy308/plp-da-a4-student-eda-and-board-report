@@ -9,8 +9,18 @@ Time coverage: not applicable; there is no date field
 Mean mathematics: 71.89
 Mean English: 74.52
 Mean science: 69.61
-Mean overall score (mean of three subjects): 72.01
-Median overall score: 71.67
+Mean average_score (mean of three subjects): 72.01
+Performance bands (exercise thresholds: <60 At Risk, 60–75 Developing, >75 On Track):
+At Risk: 105 students (8.75%)
+Developing: 687 students (57.25%)
+On Track: 408 students (34.00%)
+Study-hours vs average_score OLS slope: 2.117 score points per additional hour
+Study-hours vs average_score OLS R-squared: 0.495
+Three strongest Pearson relationships with average_score:
+English: 0.827 (part-whole correlation; English is a component of average_score)
+Science: 0.815 (part-whole correlation; science is a component of average_score)
+Mathematics: 0.814 (part-whole correlation; mathematics is a component of average_score)
+Median average_score: 71.67
 Mean attendance rate: 0.80
 Mean study hours: 5.08
 Skewness of study hours: 1.17 (right-skewed)
@@ -21,8 +31,8 @@ Pearson correlation: attendance rate vs overall score = 0.359
 Pearson correlation: study hours vs overall score = 0.704
 Private mean maths: 76.13
 Public mean maths: 70.25
-Private mean overall score: 76.01
-Public mean overall score: 70.46
+Private mean average_score: 76.01
+Public mean average_score: 70.46
 Mean maths by county:
 Kisumu 72.57
 Nakuru 72.35
