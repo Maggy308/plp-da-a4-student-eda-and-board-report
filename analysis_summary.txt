@@ -1,31 +1,59 @@
-STUDENT PERFORMANCE (synthetic, 1,200 records)
-Average Mathematics: 71.89
-Average English: 74.52
-Average Science: 69.61
-Overall average (mean of three subjects): 72.01
-Overall median: 71.67
-Attendance rate vs overall score correlation: 0.359
-Study hours vs overall score correlation: 0.704
-Private school mean overall score: 76.01
-Public school mean overall score: 70.46
-County mean overall scores:
-Kisumu 73.07
-Mombasa 72.17
-Nairobi 71.96
-Nyeri 71.94
-Nakuru 71.84
-Turkana 70.97
+PLP A4 — REPRODUCIBLE ANALYSIS SUMMARY
+All values below are generated from the fixed random seeds in generate_data.py.
+Both datasets are synthetic teaching data, not observations from real schools or a real retailer.
 
-DUKA ELECTRONICS (synthetic, 1,000 orders)
+STUDENT PERFORMANCE
+Rows: 1,200
+Grain: one row per student
+Time coverage: not applicable; there is no date field
+Mean mathematics: 71.89
+Mean English: 74.52
+Mean science: 69.61
+Mean overall score (mean of three subjects): 72.01
+Median overall score: 71.67
+Mean attendance rate: 0.80
+Mean study hours: 5.08
+Skewness of study hours: 1.17 (right-skewed)
+Skewness of attendance rate: -0.86 (left-skewed)
+Pearson correlation: attendance rate vs maths = 0.300
+Pearson correlation: study hours vs maths = 0.560
+Pearson correlation: attendance rate vs overall score = 0.359
+Pearson correlation: study hours vs overall score = 0.704
+Private mean maths: 76.13
+Public mean maths: 70.25
+Private mean overall score: 76.01
+Public mean overall score: 70.46
+Mean maths by county:
+Kisumu 72.57
+Nakuru 72.35
+Nairobi 72.09
+Mombasa 71.75
+Nyeri 71.75
+Turkana 70.78
+Maths score >=60 is used only as an exercise pass proxy, not an official pass rule.
+The private-school group has higher average maths within each attendance band, but this is descriptive and does not establish causation.
+
+DUKA ELECTRONICS
+Rows: 1,000
+Grain: one row per order
 Reporting period: 2026-01-01 to 2026-06-29
 Orders: 1,000
 Units sold: 3,012
 Revenue (KES): 71,792,500
 Average order value (KES): 71,792.50
-Highest-revenue branch: Nairobi (KES 26,106,100)
+Highest-revenue branch: Nairobi (KES 26,106,100; 36.4% of revenue)
 Highest-revenue product: Laptop (KES 41,535,000)
-Highest-revenue channel: In-store
-Highest-revenue month: April 2026
+Highest-revenue channel: In-store (KES 40,969,200)
+Highest-revenue month: April 2026 (KES 13,518,300)
+June is a partial month because the final sale date is 29 June.
+Branch Q1-to-Q2 revenue changes:
+Eldoret +49.9%
+Kisumu +17.0%
+Nairobi +9.1%
+Mombasa -25.5%
+Nakuru -26.5%
 
-CAVEATS
-The datasets are synthetic. Correlation is not causation. Revenue is quantity multiplied by unit price. No cost, discount, return or inventory fields were supplied; profit, margin and stock availability cannot be inferred.
+LIMITATIONS
+The student dataset is synthetic and has no time dimension. Correlation and within-band comparisons do not establish causation; household income, prior attainment, teacher ratios and school resources are not included.
+The sales dataset is synthetic. Revenue is quantity multiplied by unit price. No cost, discount, returns, inventory, customer or marketing-spend fields are supplied; profit, margin, stock-outs, retention and marketing return cannot be inferred.
+Q2 sales end on 29 June, one day short of the full calendar quarter. June is also a partial month.
